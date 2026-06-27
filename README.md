@@ -52,7 +52,7 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install python3 python3-pip python3-pil git -y
 
 # Clone the repository framework
-git clone [https://github.com/YOUR_GITHUB_USERNAME/HCO-MetaX](https://github.com/YOUR_GITHUB_USERNAME/HCO-MetaX)
+git clone https://github.com/Hackerscolonyofficial/HCO-Meta-X.git
 
 # Navigate into the core deployment matrix
 cd HCO-MetaX
@@ -80,9 +80,8 @@ pkg install python git -y
 pkg install libjpeg-turbo libtiff -y
 
 # Clone the core system directory
-git clone [https://github.com/YOUR_GITHUB_USERNAME/HCO-MetaX](https://github.com/YOUR_GITHUB_USERNAME/HCO-MetaX)
+git clone https://github.com/Hackerscolonyofficial/HCO-Meta-X.git
 
-```
 # Navigate inside the active directory block
 cd HCO-MetaX
 
@@ -96,14 +95,14 @@ chmod +x setup.sh
 # Execute the core metadata tracking engine
 python hco_metax.py
 
-
+```
 #🌐 Community Channels & Support Links
 ​Thank you for utilizing the HCO-MetaX module! Do support us to keep making advanced tools. If you encounter setup errors, configuration issues, or require assistance, do join us for any help via our community channels:
 ​📺 YouTube Channel: Hackers Colony Tech
 ​💬 WhatsApp Group: Join Official WhatsApp Matrix
 ​✈️ Telegram Portal: Join Official Telegram Channel
 ​<p align="center">
-<b>This tool is Coded with ❤️ by Azhar</b>
+#<b>This tool is Coded with ❤️ by Azhar</b>
 
 <sub>© Hackers Colony Tech Ecosystem. All rights reserved.</sub>
 </p>
